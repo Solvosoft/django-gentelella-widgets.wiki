@@ -4,3 +4,4 @@ Here will gona add information about how to use this app.
 
 ## Widgets
 
+* Crud List Card <https://github.com/luisza/django-gentelella-widgets/wiki/Using-CrudList>
