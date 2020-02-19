@@ -2,6 +2,13 @@
 
 This widget helps you to add items in the select, you could use like this
 
+Works for:
+
+* SelectWithAdd
+* SelectMultipleAdd
+
+**Important:**   Permissions needs to be checked on view 
+
 1. Create a creation view 
 
 ```
