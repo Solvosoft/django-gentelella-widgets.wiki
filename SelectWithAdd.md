@@ -7,7 +7,7 @@ This widget helps you to add items in the select, you could use like this
 ```
 def add_view_select(request):
     if request.method == 'POST':
-        # return JsonResponse({'ok': True, 'id': '', 'name': '' })
+        # return JsonResponse({'ok': True, 'id': '', 'text': '' })
         return JsonResponse({'ok': False,
                              'title': "Esto no dice nada",
                              'message': 'Esto es un errror'})
